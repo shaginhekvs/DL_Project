@@ -1,0 +1,148 @@
+Setup
+Namespace(alf=2, epochs=25, feat_vec_size=64, lr=0.1, mlf=1, nb_evals=10, no_batch_norm=True, p_dropout=0.5)
+------------------------
+model: True |loss_class: True |loss_digits: True |weight_sharing: True |
+Train:-------
+Accuracy classifier_mean: 89.88% |	 Accuracy classifier_std: 2.2319498202244623%
+Accuracy digits_mean: 97.77999999999999% |	 Accuracy digits_std: 2.42561332450166%
+loss_mean: 0.657985779237747 |	 loss_std: 0.4636024974274288
+Test:-------
+Accuracy classifier_mean: 86.90999999999998% |	 Accuracy classifier_std: 3.4578750700394028%
+Accuracy digits_mean: 95.13000000000001% |	 Accuracy digits_std: 3.123155455624967%
+loss_mean: 1.6384243181228637 |	 loss_std: 1.5750530112904262
+------------------------------------------------
+Running time model: 120.08749389648438s
+
+model: True |loss_class: True |loss_digits: True |weight_sharing: False |
+Train:-------
+Accuracy classifier_mean: 87.72% |	 Accuracy classifier_std: 2.8177295824830315%
+Accuracy digits_mean: 99.27% |	 Accuracy digits_std: 0.22383029285599412%
+loss_mean: 0.4514040125370026 |	 loss_std: 0.10242783403154983
+Test:-------
+Accuracy classifier_mean: 84.09% |	 Accuracy classifier_std: 5.155084868360559%
+Accuracy digits_mean: 96.00999999999999% |	 Accuracy digits_std: 0.40360872141221166%
+loss_mean: 1.112298548412323 |	 loss_std: 0.15295961186413098
+------------------------------------------------
+Running time model: 116.77898287773132s
+
+model: True |loss_class: True |loss_digits: False |weight_sharing: True |
+Train:-------
+Accuracy classifier_mean: 92.16% |	 Accuracy classifier_std: 0.7031358332498785%
+Accuracy digits_mean: 57.39000000000001% |	 Accuracy digits_std: 13.18237080346324%
+loss_mean: 0.19004624189138414 |	 loss_std: 0.011654575193066796
+Test:-------
+Accuracy classifier_mean: 85.31% |	 Accuracy classifier_std: 0.6024118192731619%
+Accuracy digits_mean: 55.76000000000001% |	 Accuracy digits_std: 13.203953953267181%
+loss_mean: 0.3330715885639191 |	 loss_std: 0.0064106299997527955
+------------------------------------------------
+Running time model: 128.89063906669617s
+
+model: True |loss_class: True |loss_digits: False |weight_sharing: False |
+Train:-------
+Accuracy classifier_mean: 84.41000000000001% |	 Accuracy classifier_std: 1.8896825130164059%
+Accuracy digits_mean: 47.010000000000005% |	 Accuracy digits_std: 10.461591657104572%
+loss_mean: 0.33584185240268705 |	 loss_std: 0.02488927829995887
+Test:-------
+Accuracy classifier_mean: 79.39% |	 Accuracy classifier_std: 3.2497538368313372%
+Accuracy digits_mean: 48.05999999999999% |	 Accuracy digits_std: 8.897437833443963%
+loss_mean: 0.42107263269424433 |	 loss_std: 0.04916021232555161
+------------------------------------------------
+Running time model: 127.35230708122253s
+
+model: True |loss_class: False |loss_digits: True |weight_sharing: True |
+Train:-------
+Accuracy classifier_mean: 49.94% |	 Accuracy classifier_std: 6.658258030446102%
+Accuracy digits_mean: 98.00000000000001% |	 Accuracy digits_std: 2.596536154186958%
+loss_mean: 0.4458034265846013 |	 loss_std: 0.5867797689982298
+Test:-------
+Accuracy classifier_mean: 51.449999999999996% |	 Accuracy classifier_std: 6.008202726273475%
+Accuracy digits_mean: 96.26999999999998% |	 Accuracy digits_std: 0.9423905772024683%
+loss_mean: 0.7965334234237671 |	 loss_std: 0.2000074479448704
+------------------------------------------------
+Running time model: 123.19290971755981s
+
+model: True |loss_class: False |loss_digits: True |weight_sharing: False |
+Train:-------
+Accuracy classifier_mean: 47.35% |	 Accuracy classifier_std: 6.782514283066419%
+Accuracy digits_mean: 99.52% |	 Accuracy digits_std: 0.1536229149573723%
+loss_mean: 0.1420861205816269 |	 loss_std: 0.024808735066766965
+Test:-------
+Accuracy classifier_mean: 47.67% |	 Accuracy classifier_std: 7.170641533363664%
+Accuracy digits_mean: 95.86% |	 Accuracy digits_std: 0.3583294573433786%
+loss_mean: 0.7922910638809204 |	 loss_std: 0.058315083949207376
+------------------------------------------------
+Running time model: 125.12980914115906s
+
+model: False |loss_class: True |loss_digits: True |weight_sharing: True |
+Train:-------
+Accuracy classifier_mean: 89.08000000000001% |	 Accuracy classifier_std: 3.4321421881967527%
+Accuracy digits_mean: 95.68999999999998% |	 Accuracy digits_std: 4.7996770724706055%
+loss_mean: 1.1731616002082823 |	 loss_std: 1.1761173784575398
+Test:-------
+Accuracy classifier_mean: 85.99% |	 Accuracy classifier_std: 5.766012486979196%
+Accuracy digits_mean: 92.50999999999999% |	 Accuracy digits_std: 8.735153118291628%
+loss_mean: 1.7598468302726744 |	 loss_std: 1.725528871991535
+------------------------------------------------
+Running time model: 127.96400594711304s
+
+model: False |loss_class: True |loss_digits: True |weight_sharing: False |
+Train:-------
+Accuracy classifier_mean: 91.51000000000002% |	 Accuracy classifier_std: 1.060613030280131%
+Accuracy digits_mean: 99.27000000000001% |	 Accuracy digits_std: 0.5423098745182504%
+loss_mean: 0.35670101220607753 |	 loss_std: 0.0823209492384195
+Test:-------
+Accuracy classifier_mean: 86.43% |	 Accuracy classifier_std: 2.3405341270744184%
+Accuracy digits_mean: 95.83999999999999% |	 Accuracy digits_std: 0.4363484845854289%
+loss_mean: 1.1063950570583343 |	 loss_std: 0.07343693851916747
+------------------------------------------------
+Running time model: 108.47616910934448s
+
+model: False |loss_class: True |loss_digits: False |weight_sharing: True |
+Train:-------
+Accuracy classifier_mean: 89.91999999999999% |	 Accuracy classifier_std: 1.814827815524108%
+Accuracy digits_mean: 56.67000000000001% |	 Accuracy digits_std: 17.68932163764343%
+loss_mean: 0.23344839179515836 |	 loss_std: 0.03304201368294886
+Test:-------
+Accuracy classifier_mean: 84.08000000000001% |	 Accuracy classifier_std: 1.1487384384619486%
+Accuracy digits_mean: 53.28999999999999% |	 Accuracy digits_std: 13.355032759226013%
+loss_mean: 0.35980326290130626 |	 loss_std: 0.024075707334839363
+------------------------------------------------
+Running time model: 112.8212821483612s
+
+model: False |loss_class: True |loss_digits: False |weight_sharing: False |
+Train:-------
+Accuracy classifier_mean: 74.39% |	 Accuracy classifier_std: 3.149110985659286%
+Accuracy digits_mean: 46.05% |	 Accuracy digits_std: 13.797988983906318%
+loss_mean: 0.4852734512090683 |	 loss_std: 0.05314232101661187
+Test:-------
+Accuracy classifier_mean: 74.16000000000001% |	 Accuracy classifier_std: 5.344754437764192%
+Accuracy digits_mean: 43.98% |	 Accuracy digits_std: 11.475086056322192%
+loss_mean: 0.5030739030361174 |	 loss_std: 0.1093104277860327
+------------------------------------------------
+Running time model: 120.00696992874146s
+
+model: False |loss_class: False |loss_digits: True |weight_sharing: True |
+Train:-------
+Accuracy classifier_mean: 50.2% |	 Accuracy classifier_std: 8.132281352732456%
+Accuracy digits_mean: 97.72000000000001% |	 Accuracy digits_std: 2.6917652200739934%
+loss_mean: 0.5087226388931275 |	 loss_std: 0.6188178311976927
+Test:-------
+Accuracy classifier_mean: 50.440000000000005% |	 Accuracy classifier_std: 8.813421583017576%
+Accuracy digits_mean: 93.51999999999998% |	 Accuracy digits_std: 7.638560073731174%
+loss_mean: 1.1944586211204529 |	 loss_std: 1.2319591065335636
+------------------------------------------------
+Running time model: 116.86130881309509s
+
+model: False |loss_class: False |loss_digits: True |weight_sharing: False |
+Train:-------
+Accuracy classifier_mean: 48.620000000000005% |	 Accuracy classifier_std: 6.8924306307717025%
+Accuracy digits_mean: 99.6% |	 Accuracy digits_std: 0.10000000000000009%
+loss_mean: 0.12497296646237373 |	 loss_std: 0.009643984103916854
+Test:-------
+Accuracy classifier_mean: 49.11000000000001% |	 Accuracy classifier_std: 6.651082618641873%
+Accuracy digits_mean: 95.76% |	 Accuracy digits_std: 0.3168595903550975%
+loss_mean: 0.7828937783241272 |	 loss_std: 0.047111309826672707
+------------------------------------------------
+Running time model: 118.71291995048523s
+
+Running time: 1446.2750918865204s
